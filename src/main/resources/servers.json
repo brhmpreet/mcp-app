@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "filesystem": {
+      "command": "npx.cmd",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "E:\\java\\mcp-files-folder",
+        "E:\\java\\mcp-files-folder-2"
+      ]
+    }
+  }
+}
